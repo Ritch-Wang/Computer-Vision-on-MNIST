@@ -1,7 +1,5 @@
 # Computer-Vision-on-MNIST
 
-# Computer Vision on MNIST
-
 ## Project Overview
 
 This project is a self-learning computer vision project using the MNIST handwritten digit dataset. The goal of this project is to understand the full workflow of building, training, and evaluating a Convolutional Neural Network (CNN) for image classification.
